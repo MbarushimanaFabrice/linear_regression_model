@@ -31,7 +31,8 @@ summative/FlutterApp/macos/Pods/
 Thumbs.db
 .idea/
 *.iml
-.vscode/
 
 # Local test data
 /sample_retrain.csv
+config.bat
+node_modules
